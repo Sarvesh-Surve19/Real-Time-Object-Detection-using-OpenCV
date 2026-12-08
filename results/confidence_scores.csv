@@ -1,0 +1,5 @@
+image,object,confidence
+1,person,0.83
+1,bottle,0.78
+2,clock,0.84
+3,bottle,0.77
